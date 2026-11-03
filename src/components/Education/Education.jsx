@@ -16,7 +16,7 @@ const education = [
   {
     icon: FaGraduationCap,
     color: "#FBBF24",
-    title: "MSc Coursework in Economics",
+    title: "MSc in Economics",
     institution:
       "University of Gothenburg, School of Business, Economics and Law, Sweden",
     period: "2009 to 2011",
